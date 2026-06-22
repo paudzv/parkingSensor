@@ -1,0 +1,32 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code local workspace settings
+.vscode/
+
+
+# .NET test and coverage output
+TestResults/
+*.trx
+coverage/
+coverage.xml
+coverage.cobertura.xml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
